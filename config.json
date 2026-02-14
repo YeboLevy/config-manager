@@ -1,0 +1,17 @@
+{
+    "user_name": "Guest",
+    "preferred_language": "English",
+    "theme": "dark",
+    "notifications": {
+        "email": true,
+        "push": true,
+        "weekly_digest": false
+    },
+    "folder_paths": {
+        "downloads": "~/Downloads",
+        "documents": "~/Documents",
+        "projects": "~/Projects"
+    },
+    "recent_files": [],
+    "font_size": 14
+}
